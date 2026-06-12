@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    overflow:hidden;
+}
+
+.scene{
+    width:100vw;
+    height:100vh;
+    background:url("https://www.pngplay.com/wp-content/uploads/12/Road-PNG-Free-File-Download.png");
+    background-size:cover;
+    background-position:center;
+    position:relative;
+}
+
+/* Cars */
+.car{
+    position:absolute;
+    width:180px;
+}
+
+/* Lane 1 */
+.car1{
+    bottom:200px;
+    animation: drive1 5s linear infinite;
+}
+
+/* Lane 2 */
+.car2{
+    bottom:200px;
+    animation: drive2 10s linear infinite;
+}
+
+/* Lane 3 */
+.car3{
+    bottom:70px;
+    animation: drive3 10s linear infinite;
+}
+
+/* Lane 4 */
+.car4{
+    bottom:70px;
+    animation: drive4 30s linear infinite;
+}
+
+@keyframes drive1{
+    from{ left:-200px; }
+    to{ left:110%; }
+}
+
+@keyframes drive2{
+    from{ right:-200px; }
+    to{ right:110%; }
+}
+
+@keyframes drive3{
+    from{ left:-200px; }
+    to{ left:110%; }
+}
+
+@keyframes drive4{
+    from{ right:-200px; }
+    to{ right:110%; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="scene">
+
+    <img src="https://thfvnext.bing.com/th/id/OIP.TxLKLkmgbeATApsU59Vp4gHaE8?w=301&h=200&c=7&r=0&o=7&cb=thfvnextfalcon2&dpr=1.5&pid=1.7&rm=3" class="car car1">
+
+    <img src="https://thfvnext.bing.com/th/id/OIP.2iSrMGLnGdzAhqZSE_c_hwHaE8?w=301&h=200&c=7&r=0&o=7&cb=thfvnextfalcon2&dpr=1.5&pid=1.7&rm=3" class="car car2">
+
+    <img src="https://thfvnext.bing.com/th/id/OIP.TxLKLkmgbeATApsU59Vp4gHaE8?w=301&h=200&c=7&r=0&o=7&cb=thfvnextfalcon2&dpr=1.5&pid=1.7&rm=3" class="car car3">
+
+    <img src="https://thfvnext.bing.com/th/id/OIP.2iSrMGLnGdzAhqZSE_c_hwHaE8?w=301&h=200&c=7&r=0&o=7&cb=thfvnextfalcon2&dpr=1.5&pid=1.7&rm=3" class="car car4">
+
+</div>
+
+</body>
+</html>
